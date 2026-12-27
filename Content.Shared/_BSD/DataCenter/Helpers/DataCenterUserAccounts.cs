@@ -17,5 +17,8 @@ public struct DataCenterUserAccount
     /// </summary>
     string _password;
     HashSet<ProtoId<DataCenterPermissionPrototype>> _permissions;
-    //UNKNOWNDATATYPE -> LinkedServerEntries
+    /// <summary>
+    /// Database ID used as the actuall identifier by the databse to link between accounts
+    /// </summary>
+    public int DBID;
 }
