@@ -37,5 +37,5 @@ public enum MedicalStatus
     critical,
     dead,
     intreatment,
-    DNR,
+    DNR
 }
